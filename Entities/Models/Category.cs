@@ -16,5 +16,9 @@ namespace Entities.Models
         
         //Kategori açıklaması
         public string? Description { get; set; }
+
+
+        // 1 Kategorinin birden fazla ürünü olabilir
+        public ICollection<Product> Products { get; set; } = new List<Product>();
     }
 }

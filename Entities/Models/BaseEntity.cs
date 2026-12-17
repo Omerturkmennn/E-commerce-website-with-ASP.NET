@@ -13,6 +13,8 @@ namespace Entities.Models
         public int Id { get; set; }
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
         public DateTime UpdatedAt { get; set; }
+      
+        // soft delete yapılacak
         public bool IsDeleted { get; set; } = false;
 
     }
