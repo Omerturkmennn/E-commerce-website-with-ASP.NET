@@ -7,7 +7,7 @@ using System.Net;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Repositories
+namespace Repositories.EFCore
 {
     //uygulaman ile veritabanı arasındaki tüm iletişimi yöneten ana köprü sınıf
     // Veritabanı bağlantısını, sorguları ve değişikliklerin kaydedilmesini (SaveChanges) bu sınıf yönetir
