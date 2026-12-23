@@ -8,9 +8,8 @@ namespace Entities.Models
 {
     public class Order : BaseEntity
     {
-        // Müşteriye göstereceğimiz  sipariş numarası (Örn: "VTM-20261217-001")
+        // Müşteriye göstereceğimiz sipariş numarası (Örn: "VTM-20261217-001")
         public string OrderNumber { get; set; } = string.Empty;
-
         public string UserId { get; set; } = string.Empty;
 
         // Siparişin o anki durumu. Yeni oluşan her sipariş varsayılan olarak "Pending" (Beklemede) başlar.

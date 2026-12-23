@@ -10,7 +10,7 @@
 
         public decimal Price { get; set; }
 
-        // İndirimli fiyat (indirim yoksa null kalır)
+        // İndirimli fiyat , indirim yoksa null
         public decimal? DiscountPrice { get; set; }
 
         // Bu spesifik gramajdan/paketten depoda kaç adet kaldığı.

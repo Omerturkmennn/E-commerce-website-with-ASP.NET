@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Entities.Models
 {
-    public class OrderItem
+    public class OrderItem : BaseEntity
     {
         // Foreign Key: Bu satırın hangi siparişe ait olduğu.
         public int OrderId { get; set; }
