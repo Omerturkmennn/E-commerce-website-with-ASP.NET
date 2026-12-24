@@ -7,11 +7,13 @@ namespace VitaminAl.Extensions
     {
         public static void ConfigureDbContext(this IServiceCollection services, IConfiguration configuration)
         {
-          
+
+            //Uygulamaya "İleride bir sınıf senden RepositoryContext isterse, sen bunu otomatik üretip ona ver
+            //(Dependency Injection)" dedik.IoC kaydı
             services.AddDbContext<RepositoryContext>(options =>
-                
-                // configuration.GetConnectionString("DefaultConnection") komutu, User Secrets (secrets.json)
-                // içindeki gerçek şifreli bağlantı cümlesini otomatik olarak okur.
+
+                //"Veritabanının nerede olduğunu ve şifresini git secrets.json içindeki DefaultConnection
+                //satırından oku" dedik.
                 options.UseNpgsql(
                     configuration.GetConnectionString("DefaultConnection"),
                  
