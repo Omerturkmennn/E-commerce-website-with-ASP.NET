@@ -14,7 +14,6 @@ namespace Repositories.EFCore.Config
         public void Configure(EntityTypeBuilder<Address> builder)
         {
             builder.HasKey(a => a.Id);
-
             builder.Property(a => a.UserId).IsRequired();
             builder.Property(a => a.Title).IsRequired().HasMaxLength(50);
             builder.Property(a => a.FullName).IsRequired().HasMaxLength(100);

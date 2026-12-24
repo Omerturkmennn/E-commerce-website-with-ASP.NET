@@ -30,7 +30,7 @@ namespace Repositories.EFCore.Config
             builder.Property(c => c.Description).HasMaxLength(500);
 
             // --- SEED DATA (BAŞLANGIÇ VERİLERİ) ---
-            // Veritabanı ilk oluştuğunda Vitamin Al aktarının temel kategorileri hazır gelsin.
+            // Veritabanı ilk oluştuğunda Vitamin Al aktarının temel kategorileri hazır gelsin
             // DİKKAT: HasData içinde "DateTime.UtcNow" kullanılmaz; çünkü her build'de tarih değişeceği için
             // EF Core sürekli yeni migration üretmek ister. Bu yüzden sabit bir UTC tarih verilir
             var seedDate = new DateTime(2026, 1, 1, 0, 0, 0, DateTimeKind.Utc);

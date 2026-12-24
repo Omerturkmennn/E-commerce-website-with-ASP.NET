@@ -1,4 +1,4 @@
-
+using VitaminAl.Extensions;
 namespace VitaminAl
 {
     public class Program
@@ -11,6 +11,10 @@ namespace VitaminAl
 
             builder.Services.AddControllers()
                 .AddApplicationPart(typeof(Presentation.AssemblyReference).Assembly);//Controller'larýn Presentation katmanýndan okunmasý için
+
+
+           
+            builder.Services.ConfigureDbContext(builder.Configuration);
 
             builder.Services.AddOpenApi();
 
