@@ -14,7 +14,7 @@ namespace Services
 
         public ServiceManager(IRepositoryManager repositoryManager)
         {
-            _categoryService= new Lazy<ICategoryService>(() => new CategoryManager(repositoryManager));
+            _categoryService= new Lazy<ICategoryService>(() => new CategoryService(repositoryManager));
         }
         public ICategoryService CategoryService => _categoryService.Value;
     }
