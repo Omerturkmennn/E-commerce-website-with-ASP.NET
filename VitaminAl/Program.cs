@@ -16,7 +16,7 @@ namespace VitaminAl
            
             builder.Services.ConfigureDbContext(builder.Configuration);
             builder.Services.ConfigureRepositoryManager();
-
+            builder.Services.ConfigureServiceManager();
 
             builder.Services.AddOpenApi();
 

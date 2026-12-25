@@ -2,6 +2,9 @@
 using Repositories.EFCore;
 using Repositories.Contracts;
 using Repositories.EFCore;
+using Services;
+using Services.Contracts;
+
 
 
 namespace VitaminAl.Extensions
@@ -30,9 +33,11 @@ namespace VitaminAl.Extensions
             services.AddScoped<IRepositoryManager, RepositoryManager>();
         }
 
-
-
-
+        // Her HTTP isteği için 1 adet ServiceManager üretir.
+        public static void ConfigureServiceManager(this IServiceCollection services)
+        {
+            services.AddScoped<IServiceManager, ServiceManager>();
+        }
 
 
 
