@@ -13,7 +13,7 @@ namespace Repositories.Contracts
         // IQueryable : Where,OrderBy gibi sorgu ifadelerini kullanabilmek için eklenir
         IQueryable<T> FindAll(bool trackChanges);
 
-        // Belirli bir şarta göre kayıt getirir (Örn: p => p.Id == 5 veya p => p.CategoryId == 2).
+        //FindBuCondition: Belirli bir şarta göre kayıt getirir (Örn: p => p.Id == 5 )
         // Expression<Func<T, bool>>:yazdığımız lambda şartını EF Core'un SQL "WHERE" cümlesine çevirebilmesi için kullanılır.
         IQueryable<T> FindByCondition(Expression<Func<T, bool>> expression, bool trackChanges);
         void Create(T entity);

@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace Repositories.EFCore
 {
-    // "where T : class"  T yerine sadece sınıf verilebileceğini garanti eder.
+    // "where T : class"  T yerine sadece sınıf verilebileceğini garanti eder
     public abstract class RepositoryBase<T> : IRepositoryBase<T> where T : class
     {
         protected readonly RepositoryContext _context;

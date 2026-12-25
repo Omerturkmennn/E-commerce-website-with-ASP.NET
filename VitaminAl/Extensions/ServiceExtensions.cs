@@ -1,5 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Repositories.EFCore;
+using Repositories.Contracts;
+using Repositories.EFCore;
+
 
 namespace VitaminAl.Extensions
 {
@@ -20,6 +23,13 @@ namespace VitaminAl.Extensions
                     b => b.MigrationsAssembly("VitaminAl")
                 ));
         }
+
+        // Her HTTP isteği (request) için 1 adet RepositoryManager üretir, istek bitince bellekten temizler (AddScoped).
+        public static void ConfigureRepositoryManager(this IServiceCollection services)
+        {
+            services.AddScoped<IRepositoryManager, RepositoryManager>();
+        }
+
 
 
 
